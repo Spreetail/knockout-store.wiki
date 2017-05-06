@@ -75,7 +75,7 @@ Now ViewModel1 and ViewModel2 are completely independent from one another. `some
 However, this approach isn't perfect yet. It only works because `state` is defined in the same file as both view models. We need a way to access the state from other files. If only there were a library to do this...
 
 ## knockout-store
-**knockout-store** offers methods for getting and setting the state of your application. This allows you to set your state and get it in another.
+**knockout-store** offers methods for getting and setting the state of your application. This allows you to set your state in one file and get it in another.
 
 `setState` sets the state object for your entire application.
 ```javascript
