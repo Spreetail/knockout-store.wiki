@@ -106,7 +106,7 @@ export default ViewModel1;
 ```javascript
 import { getState } from 'knockout-store';
 
-const state = getState();
+const stateObservable = getState();
 function ViewModel2() {
      const self = this;
      self.someComputed(() => {
