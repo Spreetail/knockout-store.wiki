@@ -70,7 +70,7 @@ function ViewModel2() {
      };
 }
 ```
-Now ViewModel1 and ViewModel2 are completely independent from one another. `someProperty` is stored in a `state` object which they both have access to. When ViewModel2 updates `state.someProperty`, the changes will be reflected in ViewModel1, and vice versa. Rather than a parent selecting which properties to give to each view model, the view models can decide for themselves which state properties they're interested in.
+Now ViewModel1 and ViewModel2 are completely independent from one another. `someProperty` is stored in a `state` object which they both have access to. When ViewModel2 updates `state.someProperty`, the changes will be reflected in ViewModel1, and vice versa. Rather than a parent selecting which properties to give to each view model, the view models can decide for themselves which state properties they need.
 
 However, this approach isn't perfect yet. It only works because `state` is defined in the same file as both view models. We need a way to access the state from other files. If only there were a library to do this...
 
@@ -125,7 +125,7 @@ What an improvement! Rather than coupling our view models to one another, each o
 ### `connect`
 **knockout-store** offers an additional method, `connect`, for connecting your view models to the state without having to explicitly call `getState`. It is heavily inspired by the method of the same name from [react-redux](https://github.com/reactjs/react-redux).
 
-First, let's modify our view models a bit. Instead of calling `getState` in the files where the view models are defined, lets redefine the view models to expect the state parameters their interested in through a `params` object passed when instantiating the view model.
+First, let's modify our view models a bit. Instead of calling `getState` in the files where the view models are defined, lets redefine the view models to expect the state parameters they need through a `params` object passed when instantiating the view model.
 
 ```javascript
 function ViewModel1(params) {
