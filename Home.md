@@ -123,7 +123,7 @@ export default ViewModel2;
 What an improvement! Rather than coupling our view models to one another, each one is free to use the properties  from `state` as it needs to. If a property in `state` is updated, each view model will react appropriately.
 
 ### `connect`
-**knockout-store** offers an additional method, `connect`, for connecting your view models to state without having to explicitly call `getState`. It is heavily inspired by the method of the same name from [react-redux](https://github.com/reactjs/react-redux).
+**knockout-store** offers an additional method, `connect`, for connecting your view models to the state without having to explicitly call `getState`. It is heavily inspired by the method of the same name from [react-redux](https://github.com/reactjs/react-redux).
 
 First, let's modify our view models a bit. Instead of calling `getState` in the files where the view models are defined, lets redefine the view models to expect the state parameters their interested in through a `params` object passed when instantiating the view model.
 
