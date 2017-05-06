@@ -135,7 +135,7 @@ function ViewModel1(params) {
 ```
 
 ```javascript
-function ViewModel(params) {
+function ViewModel2(params) {
      const self = this;
      self.someComputed(() => {
           return params.someProperty() + '...or is it mine?';
